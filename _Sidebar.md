@@ -1,1 +1,1 @@
-sdfasdf
+Report bugs in issues, rather than discord or a review. Feel free to join our discord for further support, our team is always ready to help!
